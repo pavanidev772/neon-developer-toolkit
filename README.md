@@ -1,6 +1,7 @@
 # Neon Developer Toolkit
 
 A practical, beginner-friendly developer resource for learning **Neon PostgreSQL** and building database-powered applications.
+![Neon Developer Toolkit Dashboard](./dashboard%20(2).png)
 
 ## About the Project
 
@@ -78,7 +79,7 @@ Currently under development. More features and practical examples will be added.
 
 ## License
 
-MIT License (planned).
+This project is licensed under the [MIT License](./LICENSE).
 
 ## Acknowledgements
 
