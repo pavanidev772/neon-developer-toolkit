@@ -86,3 +86,17 @@ This project is licensed under the [MIT License](./LICENSE).
 - [Neon Documentation](https://neon.com/docs)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 - [React Documentation](https://react.dev/)
+## Roadmap
+
+- [x] Neon connection guide
+- [x] PostgreSQL SQL examples
+- [x] Copy SQL queries
+- [x] Database troubleshooting guide
+- [x] Neon setup tutorial
+- [x] Troubleshooting search
+- [ ] Add more PostgreSQL examples
+- [ ] Add interactive database learning exercises
+- [ ] Improve mobile responsiveness
+- [ ] Deploy the toolkit online
+
+Contributions and suggestions are welcome!
