@@ -29,7 +29,7 @@ Neon Developer Toolkit is an open-source project designed to help developers und
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/pavanidev772/neon-developer-toolkit.git
 ```
 
 ### 2. Open the project
