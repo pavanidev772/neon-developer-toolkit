@@ -1,22 +1,27 @@
 # Neon Developer Toolkit
 
-A practical, beginner-friendly developer resource for learning **Neon PostgreSQL** and building database-powered applications.
+A beginner-friendly developer workspace for exploring Neon PostgreSQL, learning SQL, and understanding database development.
+
 ![Neon Developer Toolkit Dashboard](./dashboard%20(2).png)
 
-## About the Project
+## About
 
-Neon Developer Toolkit is an open-source project designed to help developers understand Neon and PostgreSQL through practical examples, setup guides, and troubleshooting resources.
+Neon Developer Toolkit is an open-source project built to make PostgreSQL learning and database setup easier through practical guides, SQL examples, and troubleshooting resources.
+
+The project combines a developer dashboard with an interactive SQL learning playground.
 
 ## Features
 
-- **Neon Connection Guide** – Learn the basics of connecting applications to Neon.
-- **PostgreSQL Examples** – Explore common SQL queries.
-- **Copy SQL** – Copy SQL examples with one click.
-- **Database Troubleshooting** – Find explanations and solutions for common database errors.
-- **Neon Setup Tutorial** – Follow beginner-friendly setup instructions.
-- **Search** – Find troubleshooting information quickly.
+- **Neon Connection Guide** – Step-by-step database connection guidance.
+- **PostgreSQL Examples** – Ready-to-use SQL examples for common operations.
+- **SQL Playground** – Practice SQL using an interactive simulated environment.
+- **Copy SQL** – Copy example queries with one click.
+- **Saved Queries** – Save frequently used SQL examples.
+- **Query History** – Review previously entered queries.
+- **Database Troubleshooting** – Understand common database errors and solutions.
+- **Setup Tutorial** – Beginner-friendly Neon database setup instructions.
 
-## Technologies Used
+## Technology Stack
 
 - React
 - JavaScript
@@ -32,10 +37,10 @@ Neon Developer Toolkit is an open-source project designed to help developers und
 git clone https://github.com/pavanidev772/neon-developer-toolkit.git
 ```
 
-### 2. Open the project
+### 2. Navigate to the project
 
 ```bash
-cd Neon-Developer-Toolkit
+cd neon-developer-toolkit
 ```
 
 ### 3. Install dependencies
@@ -55,7 +60,7 @@ Open the local URL displayed in your terminal.
 ## Project Structure
 
 ```text
-Neon-Developer-Toolkit/
+neon-developer-toolkit/
 ├── public/
 ├── src/
 │   ├── components/
@@ -69,13 +74,38 @@ Neon-Developer-Toolkit/
 └── README.md
 ```
 
+## SQL Playground Information
+
+The SQL Playground currently operates in simulation mode.
+
+It recognizes common SQL statement patterns and displays illustrative sample results. Queries are not currently validated or executed against a live PostgreSQL database.
+
+Saved queries and query history are stored locally in the browser.
+
 ## Security
 
-Never commit database passwords, API keys, or private connection strings to GitHub.
+- Never expose database passwords or private connection strings.
+- Never commit API keys or sensitive credentials to GitHub.
+- Use environment variables for private configuration.
 
 ## Project Status
 
-Currently under development. More features and practical examples will be added.
+The toolkit is under active development. Future improvements will focus on practical database exercises, enhanced SQL learning, and improved usability.
+
+## Roadmap
+
+- [x] Neon connection guide
+- [x] PostgreSQL SQL examples
+- [x] Copy SQL queries
+- [x] Database troubleshooting guide
+- [x] Neon setup tutorial
+- [x] Troubleshooting search
+- [x] SQL Playground simulation
+- [x] Saved queries and query history
+- [ ] Add more PostgreSQL examples
+- [ ] Add interactive database learning exercises
+- [ ] Integrate a live PostgreSQL database
+- [ ] Improve mobile responsiveness
 
 ## License
 
@@ -86,17 +116,8 @@ This project is licensed under the [MIT License](./LICENSE).
 - [Neon Documentation](https://neon.com/docs)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 - [React Documentation](https://react.dev/)
-## Roadmap
 
-- [x] Neon connection guide
-- [x] PostgreSQL SQL examples
-- [x] Copy SQL queries
-- [x] Database troubleshooting guide
-- [x] Neon setup tutorial
-- [x] Troubleshooting search
-- [ ] Add more PostgreSQL examples
-- [ ] Add interactive database learning exercises
-- [ ] Improve mobile responsiveness
-- [ ] Deploy the toolkit online
+---
 
-Contributions and suggestions are welcome!
+**Built with React and PostgreSQL learning resources.**
+
